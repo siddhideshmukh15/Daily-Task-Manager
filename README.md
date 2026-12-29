@@ -12,7 +12,8 @@ Features
 6. Search Task – Search for a task by name.
 7. View Pending Tasks – Display incomplete tasks.
 8. View Completed Tasks – Display completed tasks.
-9. Exit – Close the application.
+9. Task Progress – Display total, completed and pending task counts.
+10. Exit – Close the application.
 
 Concepts Learned
 
@@ -30,9 +31,8 @@ Concepts Learned
 Technologies Used
 
 - Python 3
-- Visual Studio 
+- Visual Studio Code
 
 Author
 
-Siddhi Deshmukh
 Siddhi Deshmukh
