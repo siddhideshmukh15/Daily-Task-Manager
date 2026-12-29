@@ -3,11 +3,14 @@ tasks=[]
 while True:
     print("1. Add Task")
     print("2.View Task")
-    print("3.Complete task")
-    print("4.Delete task")
-    print("5.Search task")
+    print("3.Complete Task")
+    print("4.Delete Task")
+    print("5.Search Task")
     print("6.update Task")
-    print("7. Exit")
+    print("7.view pending Task")
+    print("8.view completed Task")
+    print("9.view progress")
+    print("10. Exit")
 
     choice=input("Enter your choice:")
 
@@ -92,8 +95,43 @@ while True:
                 except ValueError:
                     print("Enter a valid number.")
 
-
     elif choice=="7":
+        print("\n--- Pending Tasks ---")
+        found=False
+        for task in tasks:
+            if task["status"]=="pending":
+                print(task["name"])
+                found=True
+
+        if not found:
+            print("No pending tasks")
+    elif choice=="8":
+        print("\n---- Completed Task ----")
+        found=False
+        for task in tasks:
+            if task["status"]=="Completed":
+                print(task["name"])
+                found=True
+            if not found:
+                print("No completed tasks.")
+
+    elif choice=="9":
+        completed=0
+        pending=0
+
+        for task in tasks:
+            if task["status"]=="Completed":
+                completed+=1
+            else:
+                pending+=1
+
+        print("\n---- Task progress----")
+        print("Total tasks:",len(tasks))
+        print("Completed Tasks:",completed)
+        print("pending Tasks:",pending)
+
+
+    elif choice=="10":
         print("Thank you for using Daily Task Manager!")
         break
     else:
