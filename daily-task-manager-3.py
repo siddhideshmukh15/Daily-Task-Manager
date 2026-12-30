@@ -10,7 +10,8 @@ while True:
     print("7.view pending Task")
     print("8.view completed Task")
     print("9.view progress")
-    print("10. Exit")
+    print("10.Task priority")
+    print("11. Exit")
 
     choice=input("Enter your choice:")
 
@@ -130,8 +131,12 @@ while True:
         print("Completed Tasks:",completed)
         print("pending Tasks:",pending)
 
-
     elif choice=="10":
+        for task in tasks:
+            print(task["name"],"-",task["priority"])
+
+
+    elif choice=="11":
         print("Thank you for using Daily Task Manager!")
         break
     else:
