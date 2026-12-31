@@ -14,7 +14,8 @@ Features
 8. View Completed Tasks – Display all completed tasks.
 9. Task Progress – Display total, completed and pending task counts.
 10. Task Priority – Assign High, Medium or Low priority to tasks.
-11. Exit – Close the application 
+11. Task Category – Organize tasks into different categories.
+12. Exit – Close the application 
 
 Concepts Learned
 
@@ -27,6 +28,21 @@ Concepts Learned
 - Dictionary operations
 - String methods ("lower()" and "capitalize()")
 - "enumerate()" function
+- "sorted()" function
+- Lambda functions
+- Date and time handling
+- Exception handling ("try-except")
+
+Technologies Used
+
+- Python 3
+- Visual Studio Code
+
+
+
+Author
+
+Siddhi Deshmukh
 - "sorted()" function
 - Lambda functions
 - Date and time handling
