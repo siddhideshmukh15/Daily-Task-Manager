@@ -1,4 +1,5 @@
 print("==== DAILY TASK MANAGER ====")
+from datetime import date,datetime
 tasks=[]
 while True:
     print("1. Add Task")
@@ -8,18 +9,30 @@ while True:
     print("5.Search Task")
     print("6.update Task")
     print("7.view pending Task")
-    print("8. view completed Task")
-    print("9. Exit")
+    print("8.view completed Task")
+    print("9.view progress")
+    print("10.Task priority")
+    print("11.Task category")
+    print("12.view Today's Tasks")
+    print("13. Exit")
 
     choice=input("Enter your choice:")
 
     if choice=="1":
-        task=input("Enter your task:")
+        name=input("Enter your task:")
+        priority=input("Enter priority(High/Medium/low):")
+        category=input("Enter category:")
+        deadline=input("Enter deadline(yy-mm-dd):")
+        
+        
         tasks.append({
-            "name":task,
-            "status":"pending"
+            "name":name,
+            "status":"pending",
+            "priority":priority,
+            "category":category,
+            "deadline":deadline
+
         })
-        print("Task added successfully!")
 
     elif choice=="2":
         if not tasks:
@@ -115,6 +128,50 @@ while True:
                 print("No completed tasks.")
 
     elif choice=="9":
+        completed=0
+        pending=0
+
+        for task in tasks:
+            if task["status"]=="Completed":
+                completed+=1
+            else:
+                pending+=1
+
+        print("\n---- Task progress----")
+        print("Total tasks:",len(tasks))
+        print("Completed Tasks:",completed)
+        print("pending Tasks:",pending)
+
+    elif choice=="10":
+        for task in tasks:
+            print(task["name"],"-",task["priority"])
+
+    elif choice=="11":
+        category=input("Enter category:").lower()
+        found=False
+
+        for task in tasks:
+            if task["category"].lower()==category:
+                print(task["name"],"-",task["status"])
+                found=True
+        if not found:
+            print("No tasks in this category.")
+
+    elif choice == "12":
+        today = date.today().isoformat()
+        found = False
+
+        for task in tasks:
+            if task["deadline"] == today:
+                print(task["name"], "-", task["status"])
+                found = True
+
+        if not found:
+            print("No tasks due today.")
+            
+
+
+    elif choice=="13":
         print("Thank you for using Daily Task Manager!")
         break
     else:
