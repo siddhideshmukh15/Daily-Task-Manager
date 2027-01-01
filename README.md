@@ -1,4 +1,4 @@
-#Daily Task Manager
+Daily Task Manager
 
 A Python-based application that helps users organize daily activities, manage tasks, set priorities and track productivity.
 
@@ -15,7 +15,8 @@ Features
 9. Task Progress – Display total, completed and pending task counts.
 10. Task Priority – Assign High, Medium or Low priority to tasks.
 11. Task Category – Organize tasks into different categories.
-12. Exit – Close the application 
+12. View Today's Tasks – Display tasks with today's deadline.
+13. Exit – Close the application.
 
 Concepts Learned
 
@@ -36,22 +37,7 @@ Concepts Learned
 Technologies Used
 
 - Python 3
-- Visual Studio Code
-
-
-
-Author
-
-Siddhi Deshmukh
-- "sorted()" function
-- Lambda functions
-- Date and time handling
-- Exception handling ("try-except")
-
-Technologies Used
-
-- Python 3
-- Visual Studio code
+- Visual Studio Code 
 
 Author
 
