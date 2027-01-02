@@ -16,7 +16,8 @@ Features
 10. Task Priority – Assign High, Medium or Low priority to tasks.
 11. Task Category – Organize tasks into different categories.
 12. View Today's Tasks – Display tasks with today's deadline.
-13. Exit – Close the application.
+13. Sort Tasks – Arrange tasks according to priority.
+14. Exit – Close the application.
 
 Concepts Learned
 
@@ -37,7 +38,8 @@ Concepts Learned
 Technologies Used
 
 - Python 3
-- Visual Studio Code 
+- Visual Studio Code
+
 
 Author
 
